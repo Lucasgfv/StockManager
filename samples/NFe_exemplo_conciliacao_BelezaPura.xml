@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe35269999988002456789010001235500111111111111" versao="4.00">
+    <ide><cUF>35</cUF><nNF>88002</nNF><serie>1</serie><dhEmi>2026-12-01T13:42:08-03:00</dhEmi></ide>
+    <emit><CNPJ>45678901000123</CNPJ><xNome>Beleza Pura Cosméticos</xNome></emit>
+      <det nItem="1"><prod><cProd>SKU-1021</cProd><cEAN>SEM GTIN</cEAN><xProd>Sérum Facial Vitamina C</xProd><NCM>85183000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>60.0000</qCom><vUnCom>27.1600</vUnCom><vProd>1629.60</vProd></prod></det>
+    <total><ICMSTot><vNF>1629.60</vNF></ICMSTot></total>
+  </infNFe></NFe>
+</nfeProc>
